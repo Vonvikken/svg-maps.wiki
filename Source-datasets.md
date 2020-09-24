@@ -1,11 +1,10 @@
-# Source datasets
 The source datasets consist in a file for each of the 20 Italian regions and one for each of the countries that 
 share a border with Italy (France, Switzerland, Austria, Slovenia, San Marino and Vatican City). You have to 
 download them on your local drive and perform some operations (maybe one day I will implement a way to automate
 it...). The default dataset location is in the subdirectory `data` of the working directory, but can be changed
 via command line option.
 
-## Italian regions
+# Italian regions
 Create the subdirectory `regions` in the dataset directory, then go to http://overpass-turbo.eu/ and enter the
 following query:
 
@@ -32,8 +31,8 @@ of the region in lowercase (e.g. `friuli-venezia giulia.geojson` for Friuli-Vene
 exception is Valle d'Aosta (due to the apostrophe), whose file name should be `valle aosta.geojson`.
 If you prefer you can always change the names by editing the file [region.rb](lib/svg_maps_italy/region.rb).
 
-## Foreign states
-Using the previous method for the foreign states is difficult because the data would show the maritime
+# Foreign countries
+Using the previous method for the foreign countries is difficult because the data would show the maritime
 boundaries instead of the coastline. A simpler approach is shown below.
 
 First, create the subdirectory `states` in the dataset directory, then go to 
@@ -51,7 +50,7 @@ click _Download_.
 
 In the dialog that opens, set the options as below:
 - Based on _Selection_
-- Admin level min: _2_, max: _2_ (both _3_ for France).
+- Admin level min: _2_, max: _2_ (set both to _3_ for France)
 - _Land only_
 - All tags _Exclude_
 - Simplify _No_
