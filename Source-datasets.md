@@ -29,7 +29,8 @@ replacing the string `IT-xx` with the ISO 3166-2:IT code for the corresponding r
 Save the file into the `regions` directory with the extension `.geojson`, whereas the name is the one
 of the region in lowercase (e.g. `friuli-venezia giulia.geojson` for Friuli-Venezia Giulia). The only
 exception is Valle d'Aosta (due to the apostrophe), whose file name should be `valle aosta.geojson`.
-If you prefer you can always change the names by editing the file [region.rb](lib/svg_maps_italy/region.rb).
+If you prefer you can always change the names by editing the file
+[region.rb](https://github.com/Vonvikken/svg-maps/blob/master/lib/svg_maps_italy/region.rb).
 
 # Foreign countries
 Using the previous method for the foreign countries is difficult because the data would show the maritime
@@ -65,4 +66,4 @@ mapshaper -i file.geojson -each 'admin_level=admin_level.toString();id=id.toStri
 
 Finally, rename the file `out.geojson` into the nation name in lowercase (e.g. `san marino.geojson`
 for San Marino) and move it to the subdirectory `states`. You can change the file names by editing
-the file [state.rb](lib/svg_maps_italy/state.rb).
+the file [state.rb](https://github.com/Vonvikken/svg-maps/blob/master/lib/svg_maps_italy/state.rb).
