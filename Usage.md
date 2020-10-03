@@ -2,7 +2,7 @@ This script runs from command line, with the executable `create_maps`. The gener
 
 # Most frequent use cases
 
-The simplest usage is using the only mandatory option `-p` followed by the province code:
+The simplest usage is with the only mandatory option [-p](#-p---province) followed by the province code:
 ```bash
 create_map -p PA
 ```
@@ -26,19 +26,30 @@ Finally, the option [-C](#-c---extract-comuni) will generate the map of each _co
 # Options
 Here is a detailed list of all the command line options. For most of them there is a short (e.g. `-p`) and a long (e.g. `--province`) form, for the others only the long one. You can also show a detailed summary of these options through the command `create_map -h`.
 
-**Input**
+**[Input](#input)**
 - [-p, --province](#-p---province)
 - [-r, --regions](#-r---regions)
 - [-f, --foreign](#-f---foreign)
 
-**Output**
+**[Output](#output)**
 - [-c, --comune](#-c---comune)
 - [-C, --extract-comuni](#-c---extract-comuni)
 
-**Entity codes**
+**[Entity codes](#entity-codes)**
 - [-P, --list-provinces](#-p---list-provinces)
 - [-R, --list-regions](#-r---list-regions)
 - [-F, --list-foreign](#-f---list-foreign)
+
+**[Display](#display)**
+- [--css-path](#--css-path)
+- [--svg-width](#--svg-width)
+- [-b, --bb-padding](#-b---bb-padding)
+- [-n, --north-padding](#-n---north-padding)
+- [-s, --south-padding](#-s---south-padding)
+- [-w, --west-padding](#-w---west-padding)
+- [-e, --east-padding](#-e---east-padding)
+
+---
 
 ## Input
 These options specify the geographical entities that will be shown in the map.
@@ -76,6 +87,8 @@ results in a map of the province of Aosta (actually the region of Valle d'Aosta,
 
 Use [-F](#-f---list-foreign) to display the codes of the six countries that share a border with Italy.
 
+---
+
 ## Output
 The default output is a map of the province with the boundaries of its _comuni_ inside, without any further detail. The following options allow to highlight a specific _comune_.
 
@@ -100,6 +113,8 @@ create_map -p LE -C
 ```
 creates a map for each _comune_ of the province of Lecce and saves it into a subdirectory named `Lecce` of the output directory.
 
+---
+
 ## Entity codes
 These options are used for displaying province, region and country codes. 
 
@@ -112,3 +127,31 @@ Display a list of the codes used by the option [-r](#-r---regions).
 
 ### -F, --list-foreign
 Display a list of the codes used by the option [-f](#-f---foreign).
+
+---
+
+## Display
+Use these options to change the look of the generated maps.
+
+### --css-path
+Specify a custom CSS stylesheet for the generated maps. The default CSS is located in `style/style.css`.
+Please refer to the [styling](Styling.md) section of the wiki if you want to write a custom stylesheet.
+
+### --svg-width
+Set the default width of the SVG map in pixels. The default value is `1600`.
+
+### -b, --bb-padding
+Set the amount of surrounding territory to display around the province map in the four directions, expressed in degrees. The default is `0.05`.
+
+### -n, --north-padding
+Set the amount of surrounding territory to display around the province map only for the North direction, expressed in degrees. The default is `0.05`.
+
+### -s, --south-padding
+Set the amount of surrounding territory to display around the province map only for the South direction, expressed in degrees. The default is `0.05`.
+
+### -w, --west-padding
+Set the amount of surrounding territory to display around the province map only for the West direction, expressed in degrees. The default is `0.05`.
+
+### -e, --east-padding
+Set the amount of surrounding territory to display around the province map only for the East direction, expressed in degrees. The default is `0.05`.
+
