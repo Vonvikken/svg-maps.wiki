@@ -4,3 +4,4 @@
 
 *[[Source datasets|Preparing source datasets]]
 *[[Usage]]
+*[[Styling|Styling the maps]]
