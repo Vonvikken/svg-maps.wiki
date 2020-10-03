@@ -49,6 +49,12 @@ Here is a detailed list of all the command line options. For most of them there 
 - [-w, --west-padding](#-w---west-padding)
 - [-e, --east-padding](#-e---east-padding)
 
+**[Other](#other)**
+- [-d, --data-dir](#-d---data-dir)
+- [--add-osm-metadata](#--add-osm-metadata)
+- [--no-clean-tmp](#--no-clean-tmp)
+- [-h, --help](#-h---help)
+
 ---
 
 ## Input
@@ -155,3 +161,18 @@ Set the amount of surrounding territory to display around the province map only 
 ### -e, --east-padding
 Set the amount of surrounding territory to display around the province map only for the East direction, expressed in degrees. The default is `0.05`.
 
+---
+
+## Other
+
+### -d, --data-dir
+Use this option to set a different directory for the data. This directory contains the source datasets and the `tmp` and `out` subdirectories. The default data directory is `data`.
+
+### --add-osm-metadata
+Use this options without arguments if you want to include the OpenStreetMap metadata for each displayed entity. This could result in large file size.
+
+### --no-clean-tmp
+This option, without arguments, prevents the `tmp` directory to be cleaned by intermediate files after finish. Used for debugging purposes.
+
+### -h, --help
+Show a brief summary of the command line options and exit.
