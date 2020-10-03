@@ -141,7 +141,7 @@ Use these options to change the look of the generated maps.
 
 ### --css-path
 Specify a custom CSS stylesheet for the generated maps. The default CSS is located in `style/style.css`.
-Please refer to the [styling](Styling.md) section of the wiki if you want to write a custom stylesheet.
+Please refer to the [Styling](https://github.com/Vonvikken/svg-maps/wiki/Styling) section of the wiki if you want to write a custom stylesheet.
 
 ### --svg-width
 Set the default width of the SVG map in pixels. The default value is `1600`.
