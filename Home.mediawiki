@@ -1,7 +1,7 @@
 =SVG Maps Italy wiki=
 
-''Under construction!''
+Welcome to the project wiki!
 
-*[[Source datasets|Preparing source datasets]]
-*[[Usage]]
-*[[Styling|Styling the maps]]
+*[[Source datasets|Preparing source datasets]]: instructions about how to retrieve and prepare the datasets used to generate the maps.
+*[[Usage]]: detailed instructions and examples about all the command line options.
+*[[Styling|Styling the maps]]: a brief reference about how to change the style of the maps.
