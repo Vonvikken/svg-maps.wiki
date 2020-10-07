@@ -34,5 +34,5 @@ mapshaper -i file.geojson -each 'admin_level=admin_level.toString();id=id.toStri
 
 Finally, rename the file `out.geojson` into the nation name in lowercase (e.g. `san marino.geojson` for San Marino) and move it to the subdirectory `states`. You can change the file names by editing the file [state.rb](https://github.com/Vonvikken/svg-maps/blob/master/lib/svg_maps_italy/state.rb).
 
-# Coastal lagoons
-Four Italian regions (Veneto, Friuli-Venezia Giulia, Emilia-Romagna and Toscana) feature quite important coastal lagoons, whose the most famous is perhaps the one in which the city of Venice lies. In the original datasets these are not shown, resulting as solid land: you can optionally "carve" the actual coastline for better and more accurate visual results, simply executing the script [cut_lagoons.sh](https://github.com/Vonvikken/svg-maps/blob/master/scripts/cut_lagoons.sh) after having downloaded the region datasets.
+# Further improvements
+Now you can optionally improve the look of the coastline of some regions, as described in [this page](https://github.com/Vonvikken/svg-maps/wiki/Coastal-lagoons).
