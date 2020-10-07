@@ -25,14 +25,18 @@ In the dialog that opens, set the options as below:
 - All tags _Exclude_
 - Simplify _No_
 
-then click _Download_.
+then click _Download_. Save the files with the following names:
+- France: `fr.geojson`
+- Switzerland: `ch.geojson`
+- Austria: `at.geojson`
+- Slovenia: `sl.geojson`
+- San Marino: `sm.geojson`
+- Vatican City: `va.geojson`
 
-Extract the GeoJSON file from the archive, then run the following command, in order to make the dataset coherent with the previous ones:
+Extract the GeoJSON file from the archive, then run the following command, in order to make the dataset coherent with the previous ones, then rename the file `out.geojson` to the original file name:
 ```bash
 mapshaper -i file.geojson -each 'admin_level=admin_level.toString();id=id.toString()' -o out.geojson
 ```
-
-Finally, rename the file `out.geojson` into the nation name in lowercase (e.g. `san marino.geojson` for San Marino) and move it to the subdirectory `states`. You can change the file names by editing the file [state.rb](https://github.com/Vonvikken/svg-maps/blob/master/lib/svg_maps_italy/state.rb).
 
 # Further improvements
 Now you can optionally improve the look of the coastline of some regions, as described in [this page](https://github.com/Vonvikken/svg-maps/wiki/Coastal-lagoons).
