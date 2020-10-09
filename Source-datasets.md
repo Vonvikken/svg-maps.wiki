@@ -39,4 +39,4 @@ mapshaper -i file.geojson -each 'admin_level=admin_level.toString();id=id.toStri
 ```
 
 # Further improvements
-Now you can optionally improve the look of the coastline of some regions, as described in [this page](https://github.com/Vonvikken/svg-maps/wiki/Coastal-lagoons).
+Now you can optionally improve the final appearance of the generated maps, as described in [this page](https://github.com/Vonvikken/svg-maps/wiki/Visual-enhancements).
