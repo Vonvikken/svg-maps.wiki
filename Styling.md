@@ -7,7 +7,8 @@ The CSS classes used by the maps are shown below.
 - `.province`: used for the background color and the external boundaries of the **other** provinces of the same region.
 - `.region`: style of the bordering regions.
 - `.foreign`: style of the bordering foreign countries.
+- `.lake`: style of the lakes.
 
 Moreover, you can:
 - choose the color of the sea with the `background-color` property of the `svg` element;
-- control the behavior of the elements when the mouse hovers over them by the `path:hover` selector.
+- control the behavior of the elements when the mouse hovers over them by the `path:hover` and `.lakes:hover` selectors.
