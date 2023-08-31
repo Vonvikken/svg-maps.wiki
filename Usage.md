@@ -106,7 +106,7 @@ This option is ignored if [-C](#-c---extract-comuni) is used.
 
 For example:
 ```bash
-create_map -p OR -c "Villa Sant'Antonio"
+create_map -p NU -c "Villa Sant'Antonio"
 ```
 generates a map of the province of Nuoro that highlights the territory of the _comune_ of Villa Sant'Antonio.
 
