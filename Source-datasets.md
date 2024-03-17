@@ -33,7 +33,8 @@ then click _Download_. Save the files with the following names:
 - San Marino: `sm.geojson`
 - Vatican City: `va.geojson`
 
-Extract the GeoJSON file from the archive, then run the following command, in order to make the dataset coherent with the previous ones, then rename the file `out.geojson` to the original file name:
+Extract the GeoJSON file from the archive, then run the script [fix_countries.sh](https://github.com/Vonvikken/svg-maps/blob/master/scripts/fix_countries.sh) in order to make the dataset coherent with the previous ones.
+Alternatively, for each country file use the following command, then rename the file `out.geojson` to the original file name:
 ```bash
 mapshaper -i file.geojson -each 'admin_level=admin_level.toString();id=id.toString()' -o out.geojson
 ```
