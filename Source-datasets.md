@@ -2,7 +2,7 @@ The source datasets consist in a file for each of the 20 Italian regions and one
 
 # Administrative entities
 ## Italian regions
-You can download the dataset files for Italian regions using the script [download_regions.sh](https://github.com/Vonvikken/svg-maps/blob/master/scripts/download_regions.sh). Because of the Overpass server quota system, you cannot download too much data in a short amount of time, so the script will pause for a while (default: 90 seconds) between downloads. Since there are 20 regions, it could take some time to complete.
+You can download the dataset files for Italian regions using the script [wizard_regions.sh](https://github.com/Vonvikken/svg-maps/blob/master/scripts/wizard_regions.sh). Because of the Overpass server quota system, you cannot download too much data in a short amount of time, so the script will pause for a while (default: 90 seconds) between downloads. Since there are 20 regions, it could take some time to complete, but you can uncheck the ones you have previously downloaded or that you don't need.
 
 ## Foreign countries
 Using the previous method for the foreign countries is difficult because the data would show the maritime boundaries instead of the coastline. A manual approach is shown below.
